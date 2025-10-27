@@ -1,0 +1,46 @@
+:root {
+    --primary-color: #0d6efd; /* Azul Bootstrap por defecto */
+    --success-color: #198754;
+    --bg-light: #f8f9fa;
+    --text-dark: #212529;
+}
+
+body {
+    padding-top: 56px; /* Para fixed-top navbar */
+    font-family: Arial, sans-serif;
+}
+
+/* Sección Hero */
+.hero-section {
+    background: linear-gradient(rgba(13, 110, 253, 0.8), rgba(25, 135, 84, 0.8)), url('https://via.placeholder.com/1500x1000?text=Fondo+Clínica+Salud') no-repeat center center;
+    background-size: cover;
+    min-height: 100vh;
+}
+
+/* Tarjetas de Servicio/Equipo */
+.service-card, .team-card {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: none;
+}
+
+.service-card:hover, .team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Pequeña animación para el texto principal (simulando animate.css si no se usa) */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translate3d(0, 20px, 0); }
+    to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+.animate__fadeInDown { animation: fadeInUp 1s ease-out; }
+.animate__fadeInUp { animation: fadeInUp 1s ease-out 0.3s; }
+.animate__zoomIn { animation: fadeInUp 1s ease-out 0.6s; }
+
+/* Media query para ajustes responsivos */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+}
